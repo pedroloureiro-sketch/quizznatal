@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><rect width="800" height="600" fill="#120a2e"/><defs><g id="p"><circle cx="0" cy="-75" r="22"/><path d="M0-53v55M0 2l-22 48M0 2l22 48"/></g></defs>
+<g stroke-linejoin="round" stroke-width="8">
+<rect x="300" y="300" width="200" height="250" fill="#facc15" fill-opacity=".2" stroke="#facc15"/>
+<rect x="100" y="380" width="200" height="170" fill="#22d3ee" fill-opacity=".2" stroke="#22d3ee"/>
+<rect x="500" y="430" width="200" height="120" fill="#f472b6" fill-opacity=".2" stroke="#f472b6"/>
+<g font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="90" text-anchor="middle" stroke="none">
+<text x="400" y="460" fill="#facc15">1</text><text x="200" y="500" fill="#22d3ee">2</text><text x="600" y="525" fill="#f472b6">3</text></g>
+<g fill="none" stroke-linecap="round">
+<g stroke="#facc15"><use href="#p" x="400" y="250"/><path d="M400 197l-45-55M400 197l45-55"/></g>
+<g stroke="#22d3ee"><use href="#p" x="200" y="330"/><path d="M200 277l-40-20M200 277l40-20"/></g>
+<g stroke="#f472b6"><use href="#p" x="600" y="380"/><path d="M600 327l-40-20M600 327l40-20"/></g>
+</g></g></svg>

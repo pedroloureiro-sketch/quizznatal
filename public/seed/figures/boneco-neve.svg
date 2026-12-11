@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><rect width="800" height="600" fill="#120a2e"/><g stroke-linejoin="round" stroke-linecap="round" stroke-width="8">
+<g fill="#f8fafc"><circle cx="120" cy="60" r="5"/><circle cx="680" cy="90" r="6"/><circle cx="90" cy="300" r="5"/><circle cx="720" cy="330" r="5"/><circle cx="640" cy="200" r="4"/><circle cx="170" cy="170" r="4"/></g>
+<path d="M120 560H680" stroke="#22d3ee"/>
+<circle cx="400" cy="460" r="100" fill="#22d3ee" fill-opacity=".15" stroke="#22d3ee"/>
+<circle cx="400" cy="300" r="75" fill="#22d3ee" fill-opacity=".15" stroke="#22d3ee"/>
+<circle cx="400" cy="175" r="55" fill="#22d3ee" fill-opacity=".15" stroke="#22d3ee"/>
+<path d="M340 125h120M360 125V55h80v70" fill="#f472b6" fill-opacity=".3" stroke="#f472b6"/>
+<path d="M400 180l55 12-55 10z" fill="#facc15" stroke="#facc15" stroke-width="5"/>
+<g fill="#f8fafc" stroke="none"><circle cx="380" cy="160" r="7"/><circle cx="420" cy="160" r="7"/><circle cx="400" cy="280" r="7"/><circle cx="400" cy="310" r="7"/><circle cx="400" cy="440" r="8"/></g>
+<path d="M350 235q50 25 100 0M435 240l15 70" fill="none" stroke="#f472b6" stroke-width="14"/>
+<path d="M330 290l-90-60M240 230l-20-25M240 230l-30 5M470 290l90-60M560 230l20-25M560 230l30 5" fill="none" stroke="#facc15" stroke-width="6"/>
+</g></svg>
